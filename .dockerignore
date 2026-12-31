@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+frontend/node_modules
+backend/node_modules
+
+# Build outputs
+.next
+frontend/.next
+backend/dist
+out
+build
+coverage
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# VCS & editor metadata
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Agent / local tooling directories
+.agent
+.agents
+.claude
+.impeccable
+.vercel
